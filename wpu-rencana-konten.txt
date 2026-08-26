@@ -3,9 +3,10 @@ RENCANA KONTEN WPU
 -javaScript
 *ES6
 *Framework javascript
- agular 
+ vue
 react
 php framework
 laravel
 interview
 vlogs
+python
