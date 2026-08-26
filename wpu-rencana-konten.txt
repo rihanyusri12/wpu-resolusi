@@ -3,7 +3,10 @@ RENCANA KONTEN WPU
 -javaScript
 *ES6
 *Framework javascript
- strktur data dasar
+ vue
+react
 php framework
+laravel
 interview
 vlogs
+python
